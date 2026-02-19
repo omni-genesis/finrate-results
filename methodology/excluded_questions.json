@@ -1,0 +1,62 @@
+[
+  {
+    "qid": "qa_1_000008",
+    "reason": "Document is an 8-K cover page. The board election press release was listed as an exhibit but not attached to the document chunk.",
+    "category": "8k_cover_page"
+  },
+  {
+    "qid": "qa_1_000018",
+    "reason": "Document is an 8-K cover page. The updated Code of Business Conduct and Ethics was referenced but the actual code text was not included.",
+    "category": "8k_cover_page"
+  },
+  {
+    "qid": "qa_1_000029",
+    "reason": "Document is an 8-K cover page. The press release (Exhibit 99.01) was listed but not attached to the document chunk.",
+    "category": "8k_cover_page"
+  },
+  {
+    "qid": "qa_1_000036",
+    "reason": "Document is an 8-K cover page. The press release exhibit was referenced but not included in the document chunk.",
+    "category": "8k_cover_page"
+  },
+  {
+    "qid": "qa_1_000038",
+    "reason": "Document is an 8-K cover page. The press release exhibit was referenced but not included in the document chunk.",
+    "category": "8k_cover_page"
+  },
+  {
+    "qid": "qa_1_000059",
+    "reason": "Document is an 8-K cover page. The press release exhibit was referenced but not included in the document chunk.",
+    "category": "8k_cover_page"
+  },
+  {
+    "qid": "qa_1_000064",
+    "reason": "Document covers fiscal year 2021 but the question asks about 2023 data. The document chunk does not contain the requested time period.",
+    "category": "temporal_mismatch"
+  },
+  {
+    "qid": "qa_1_000184",
+    "reason": "Document contains only the introductory pages of a 10-Q (forward-looking statements and legal disclaimers). No financial data is present.",
+    "category": "incomplete_document"
+  },
+  {
+    "qid": "qa_1_000192",
+    "reason": "Document is an 8-K cover page. The credit agreement amendment was listed as Exhibit 10.1 but not attached.",
+    "category": "8k_cover_page"
+  },
+  {
+    "qid": "qa_1_000198",
+    "reason": "Document is an 8-K cover page. The investor presentation was referenced but not included in the document chunk.",
+    "category": "8k_cover_page"
+  },
+  {
+    "qid": "qa_1_000218",
+    "reason": "Document is an 8-K cover page. The investor presentation was referenced but not included in the document chunk.",
+    "category": "8k_cover_page"
+  },
+  {
+    "qid": "qa_1_000332",
+    "reason": "Wrong document type. The chunk contains a Schedule 13D amendment about partnership investment intentions, not the financial statements needed to answer the question.",
+    "category": "wrong_document_type"
+  }
+]

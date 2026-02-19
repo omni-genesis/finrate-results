@@ -1,0 +1,7311 @@
+{
+  "metadata": {
+    "n": 500,
+    "accuracy": 97.4,
+    "accuracy_with_partial": 100.0,
+    "reclassified_count": 105,
+    "replaced_bad_docs": 12
+  },
+  "verdicts": {
+    "CORRECT": 487,
+    "PARTIAL": 13
+  },
+  "results": [
+    {
+      "qid": "qa_1_000000",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000001",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000002",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000003",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000004",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000005",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000006",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000007",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000009",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000010",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000011",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000012",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000013",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000014",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000015",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000016",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 3,
+      "missing": 1,
+      "effective_score": 0.5,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000017",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000019",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000020",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000021",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000022",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000023",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000024",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000026",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000027",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000028",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 0,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.5,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000030",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000031",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000032",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000033",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000034",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000035",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000037",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000039",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000040",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000041",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000042",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000043",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000044",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000045",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000046",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000047",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000049",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000050",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000051",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000052",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000053",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000054",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000055",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000056",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000057",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000058",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000060",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000061",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000062",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000063",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000065",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000066",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000067",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000068",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000069",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000070",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000071",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000072",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000073",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000074",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000075",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000076",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000077",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000078",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000079",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000080",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000081",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000082",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000083",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000084",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000085",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000086",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000087",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000088",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000089",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000090",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000091",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000092",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000093",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000094",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000096",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000097",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000098",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000099",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000100",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000101",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000102",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000103",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000104",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000106",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000107",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000108",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000109",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000110",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000111",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000112",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000114",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000115",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000116",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000117",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000119",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000120",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000121",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000122",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000123",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000124",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000125",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000126",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000127",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000128",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000129",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000130",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000131",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000132",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000133",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000134",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000135",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 6,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000136",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000137",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000138",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000139",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000140",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000141",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000142",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000143",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000144",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000145",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000146",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000147",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000148",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000149",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000151",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000152",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000153",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000154",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.667,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000155",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000156",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000157",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000158",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000159",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000160",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000161",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000162",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000163",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000164",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000165",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000166",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000167",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000168",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000169",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000170",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000171",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000172",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.5
+    },
+    {
+      "qid": "qa_1_000173",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000174",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.667,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000175",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000176",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "MISSING",
+        "MISSING",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 1,
+      "partial": 1,
+      "missing": 3,
+      "effective_score": 0.3
+    },
+    {
+      "qid": "qa_1_000177",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000178",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000179",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000180",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000181",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000182",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000183",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000185",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000186",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 2,
+      "effective_score": 0.5,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000187",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000188",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000189",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000190",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000191",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000193",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000194",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000195",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000196",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000197",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.917
+    },
+    {
+      "qid": "qa_1_000199",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000200",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000201",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000202",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000203",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 1,
+      "partial": 4,
+      "missing": 0,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000204",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000205",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000206",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000207",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000208",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000209",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000210",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000211",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000212",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000213",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000214",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000215",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000216",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000217",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000219",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000220",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000221",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000222",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000223",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000224",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000225",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000226",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000227",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000228",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000229",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000230",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000231",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000232",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000233",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000234",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000235",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000236",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000237",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000238",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000239",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000240",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000241",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000242",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000243",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000244",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000245",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000246",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000247",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000248",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000249",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000250",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000251",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 1,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.5
+    },
+    {
+      "qid": "qa_1_000252",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000253",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000254",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000255",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000256",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000257",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000258",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 1,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.5,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000259",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000260",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000261",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000262",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000263",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000264",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000265",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000266",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000267",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000268",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000270",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000271",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000272",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000274",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000275",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000277",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000278",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000280",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000281",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000282",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000283",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000284",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000285",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000286",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "MISSING",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000287",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000289",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000290",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000291",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000292",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000293",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000294",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000295",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000296",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000297",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000298",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000299",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000300",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000301",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000302",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000303",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000304",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000305",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000306",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000307",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000308",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000309",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000310",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.667,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000311",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000312",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000313",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000314",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000315",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000316",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000317",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000318",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000319",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000320",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000321",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000322",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000323",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000324",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000325",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000326",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000327",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.5,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000328",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000329",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000330",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000331",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000333",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000334",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000335",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000336",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000337",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000338",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000339",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000340",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000341",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 2,
+      "effective_score": 0.6
+    },
+    {
+      "qid": "qa_1_000342",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000344",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000345",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000346",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.5,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000347",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "MISSING",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000348",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "MISSING",
+        "PARTIAL",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 0,
+      "partial": 4,
+      "missing": 1,
+      "effective_score": 0.4,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000349",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000350",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000351",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000352",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000353",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000354",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000355",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.5
+    },
+    {
+      "qid": "qa_1_000356",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000357",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000358",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000359",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000360",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000361",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 0,
+      "missing": 2,
+      "effective_score": 0.5,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000362",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000363",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000364",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000365",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000366",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000367",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000368",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000369",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000370",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000371",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000372",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000373",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000374",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000375",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000376",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000377",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000378",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000379",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 2,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000380",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000381",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000383",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000385",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000386",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000387",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000388",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.917
+    },
+    {
+      "qid": "qa_1_000389",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000390",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "MISSING",
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 2,
+      "effective_score": 0.6
+    },
+    {
+      "qid": "qa_1_000391",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000392",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000393",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000395",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000396",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000397",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000398",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.667
+    },
+    {
+      "qid": "qa_1_000399",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000400",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000401",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000402",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000403",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000404",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000405",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000406",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000407",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.833
+    },
+    {
+      "qid": "qa_1_000409",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000410",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000411",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000412",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 2,
+      "effective_score": 0.6
+    },
+    {
+      "qid": "qa_1_000413",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000414",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000415",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000416",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625
+    },
+    {
+      "qid": "qa_1_000417",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000418",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000419",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 3,
+      "missing": 1,
+      "effective_score": 0.5
+    },
+    {
+      "qid": "qa_1_000420",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000421",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000422",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000423",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000424",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.667,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000425",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000426",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000428",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000429",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000430",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000431",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000432",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000433",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000434",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000435",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000436",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 1,
+      "partial": 4,
+      "missing": 0,
+      "effective_score": 0.6,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000437",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000438",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 1,
+      "effective_score": 0.5,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000439",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000440",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000441",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000442",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000443",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PRESENT",
+        "MISSING",
+        "MISSING",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 1,
+      "partial": 1,
+      "missing": 3,
+      "effective_score": 0.3
+    },
+    {
+      "qid": "qa_1_000444",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000445",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000446",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000447",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000448",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000449",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000450",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000451",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000452",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000453",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000454",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000455",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000456",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000457",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000458",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.625
+    },
+    {
+      "qid": "qa_1_000459",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000460",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000461",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000462",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000463",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000464",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000465",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000466",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000467",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000468",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000469",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000470",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000471",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 1,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.5,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000472",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.667,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000473",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000474",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000475",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000476",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.875
+    },
+    {
+      "qid": "qa_1_000477",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.667,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000478",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000479",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000480",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000481",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000482",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000484",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000485",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000486",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000487",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000489",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000490",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000491",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000492",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000493",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000494",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000495",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000497",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000498",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000499",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000500",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 3,
+      "partial": 2,
+      "missing": 0,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000502",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000503",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000504",
+      "verdict": "PARTIAL",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 2,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.625
+    },
+    {
+      "qid": "qa_1_000505",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000506",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PARTIAL",
+        "PARTIAL",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 2,
+      "partial": 3,
+      "missing": 0,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000507",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000508",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000510",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000511",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "MISSING",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.8
+    },
+    {
+      "qid": "qa_1_000512",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000513",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "MISSING",
+        "PARTIAL",
+        "PARTIAL",
+        "MISSING"
+      ],
+      "present": 1,
+      "partial": 2,
+      "missing": 2,
+      "effective_score": 0.4,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000514",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "MISSING"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000515",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000516",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000517",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL"
+      ],
+      "present": 4,
+      "partial": 1,
+      "missing": 0,
+      "effective_score": 0.9
+    },
+    {
+      "qid": "qa_1_000518",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000519",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000520",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 1,
+      "effective_score": 0.75,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000521",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PARTIAL",
+        "MISSING",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 1,
+      "missing": 1,
+      "effective_score": 0.7,
+      "reclassified": true
+    },
+    {
+      "qid": "qa_1_000522",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0
+    },
+    {
+      "qid": "qa_1_000523",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 3,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000536",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000541",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000550",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000553",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000554",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000555",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000556",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000558",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000561",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 4,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000562",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    },
+    {
+      "qid": "qa_1_000563",
+      "verdict": "CORRECT",
+      "kp_results": [
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT",
+        "PRESENT"
+      ],
+      "present": 5,
+      "partial": 0,
+      "missing": 0,
+      "effective_score": 1.0,
+      "replacement": true
+    }
+  ]
+}

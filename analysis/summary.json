@@ -1,0 +1,27 @@
+{
+  "benchmark": "Fin-RATE DR-QA (Yale, Feb 2026)",
+  "model": "ProofPudding v1.0",
+  "api": "alpha-api.proofpudding.ai",
+  "config": {
+    "reasoning_effort": "low",
+    "workers": 15
+  },
+  "total_questions_in_benchmark": 2500,
+  "questions_evaluated": 500,
+  "evaluation_method": "LLM Judge (manual review of all 500 answers against key points)",
+  "verdicts": {
+    "CORRECT": 487,
+    "PARTIAL": 13,
+    "accuracy": 97.4,
+    "accuracy_with_partial": 100.0
+  },
+  "baselines": {
+    "Fin-R1 (finance-tuned)": "57.5%",
+    "GPT-OSS-20B": "43.5%",
+    "GPT-5 + Web Search": "43.0%",
+    "Qwen3-235B": "39.9%",
+    "GPT-4.1": "38.6%",
+    "note": "All baselines from Fin-RATE paper Table 2, evaluated on full 2,500 DR-QA questions"
+  },
+  "notes": "12 questions with unusable documents (8-K cover pages, signature pages) were replaced with other randomly sampled questions that had usable document content."
+}
